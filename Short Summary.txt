@@ -1,0 +1,40 @@
+📄 Assignment Summary
+
+***Approach & Tools***
+
+For this assignment, I chose the Python track as it allowed me to work efficiently with CSV datasets using pandas. 
+Python enabled me to write clean, readable, and modular code to perform data cleaning, joins, aggregations, and feature
+engineering. The enriched dataset and aggregated outputs were then seamlessly integrated into Power BI for visualization 
+and insight generation.
+
+***Challenges***
+
+•Limited prior exposure to Python statistical and concepts, especially while calculating averages and delivery time metrics.
+•Changing DAX formula in Power BI for creating KPIs and calculated measures.
+•Debugging errors caused by execution order in Jupyter/Colab, such as variables not being defined.
+
+***Use of LLMs***
+
+•I used Claud.ai and Chatgpt tool as a support tool to guide me and complete task in given time or speed up problem-solving
+ and validate logic within the given time constraints. 
+•These LLM helped in structuring analysis steps, debugging errors, and improving code clarity. 
+•All generated suggestions were understood, able to present and implemented to ensure correctness and learning.
+
+***Why I best for your Team***
+
+•My long-term goal is to grow as a data analyst who can bridge technical analysis with business decision-making. 
+•I am particularly interested in roles that involve data-driven problem solving, stakeholder communication, and continuous learning. 
+•The analytical focus and real-world problem context of this assignment strongly align with the type of work 
+ I aim to pursue, making organizations like yours a perfect fit for my long-term career aspirations.
+•This assignment provided a valuable opportunity to apply analytical skills in a practical setting, and I thoroughly enjoyed
+working through the end-to-end data analysis and visualization process.
+
+
+
+
+
+
+
+
+
+
